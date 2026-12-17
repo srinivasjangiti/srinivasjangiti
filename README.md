@@ -1,4 +1,4 @@
-<img src="assets/editorial/hero-ivory.svg" alt="Srinivas Jangiti. Software engineering and applied AI/ML. B.Tech CSE AI, class of 2027. Screen Monk on Microsoft Store; VIGIL has a reported test PR-AUC of 0.9666; BeforeYouSign semantic retrieval research preprint." width="1120">
+<img src="assets/editorial/hero-dark-observatory-original.svg" alt="Srinivas Jangiti — Software Engineering · Applied AI/ML · Data Analytics. srinivasjangiti.in." width="1068">
 
 <p align="center">
   <a href="https://srinivasjangiti.in"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
@@ -6,7 +6,9 @@
   <a href="mailto:srinivasajan.work@gmail.com">Email</a>
 </p>
 
-I like building systems: software people can use, machine learning models that can be evaluated, and applied AI tools that solve a specific problem. Currently interning at **Shree Balaji Enterprises**, Mumbai, and open to early-career **software engineering, applied AI/ML and data-focused roles**.
+**B.Tech CSE (AI), Class of 2027.** I like building systems: software people can use, machine learning models that can be evaluated, and applied AI tools that solve a specific problem. Currently interning at **Shree Balaji Enterprises**, Mumbai, and open to early-career **software engineering, applied AI/ML and data analytics roles**.
+
+**Engineering highlights:** Microsoft Store-published Screen Monk · VIGIL (reported test PR-AUC: 0.9666) · BeforeYouSign research preprint.
 
 ## Selected engineering work
 
