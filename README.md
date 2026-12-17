@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" alt="Srinivas Jangiti | Software engineering and applied AI/ML | B.Tech CSE (AI), class of 2027" width="1120">
-</picture>
+<img src="assets/hero-light.svg" alt="Srinivas Jangiti | Software engineering and applied AI/ML | B.Tech CSE (AI), class of 2027" width="1120">
 
 <p align="center">
   <a href="https://srinivasjangiti.in"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
