@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 320" width="1120" height="320" role="img" aria-labelledby="title desc">
+<title id="title">Srinivas Jangiti — Engineering portfolio</title>
+<desc id="desc">Software engineering, applied AI and machine learning. A restrained editorial design with an original orbital monogram.</desc>
+<rect x="0.5" y="0.5" width="1119" height="319" rx="12" fill="#F1EEE6" stroke="#C1C8C2"/>
+<path d="M42 42H1078M42 278H1078" stroke="#C1C8C2" opacity=".7"/>
+<path d="M742 67V254" stroke="#C1C8C2" opacity=".55"/>
+<g fill="#4D6568" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="2.4">
+<text x="47" y="28">SRINIVASJANGITI.IN</text><text x="1074" y="28" text-anchor="end">MUMBAI · INDIA</text>
+</g>
+<text x="46" y="119" font-family="Georgia, Times New Roman, serif" font-size="60" letter-spacing="-2.6" fill="#1A2930">Srinivas Jangiti.</text>
+<text x="50" y="168" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#315D52">Software engineering · Applied AI/ML</text>
+<text x="50" y="213" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#4D6568">Full-stack systems, machine intelligence and shipped products.</text>
+<g fill="#4D6568" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="1.2">
+<text x="47" y="303">B.TECH CSE (AI) · CLASS OF 2027</text><text x="1074" y="303" text-anchor="end">PORTFOLIO / GITHUB</text></g>
+<g transform="translate(914 160)">
+  <circle r="94" fill="#E6E2D8" stroke="#C1C8C2"/>
+  <circle r="73" fill="none" stroke="#C1C8C2" stroke-dasharray="2 6"/>
+  <circle r="52" fill="none" stroke="#C1C8C2"/>
+  <path d="M-111 32C-72 64 79 25 111 -31M-111 -32C-53 -59 55 -14 111 32" stroke="#456E63" stroke-opacity=".55" stroke-width="1.15" fill="none"/>
+  <ellipse rx="118" ry="39" transform="rotate(-32)" fill="none" stroke="#456E63" opacity=".75"/>
+  <ellipse rx="111" ry="39" transform="rotate(32)" fill="none" stroke="#C1C8C2" opacity=".8"/>
+  <path d="M0 -113v12M0 101v12M-113 0h12M101 0h12" stroke="#C1C8C2"/>
+  <circle cx="-79" cy="52" r="4" fill="#315D52"/><circle cx="79" cy="-51" r="5" fill="#315D52"/>
+  <circle cx="-36" cy="-87" r="2" fill="#1A2930"/><circle cx="100" cy="38" r="2.5" fill="#1A2930"/>
+  <text y="18" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="59" font-style="italic" letter-spacing="-8" fill="#1A2930">SJ</text>
+</g>
+</svg>
