@@ -44,7 +44,7 @@ Currently interning at **Shree Balaji Enterprises** in Mumbai. Open to early-car
       <strong>Machine learning · Streaming inference</strong><br>
       Online feature engineering, cost-sensitive fraud scoring, model comparison and explainability.
       <p><code>Python</code> <code>LightGBM</code> <code>FastAPI</code> <code>SHAP</code></p>
-      <a href="https://github.com/srinivasjangiti/vigil#readme">Architecture &amp; benchmark methodology</a>
+      <a href="https://thevigil.vercel.app">Live project</a> · <a href="https://github.com/srinivasjangiti/vigil#readme">Architecture &amp; benchmarks</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://shreebalajienterprises.live"><img src="https://srinivasjangiti.in/work/shree-balaji/01-homepage.webp" alt="Shree Balaji Enterprises live property website" width="100%"></a>
@@ -57,7 +57,7 @@ Currently interning at **Shree Balaji Enterprises** in Mumbai. Open to early-car
   </tr>
 </table>
 
-**More engineering work:** [FROST](https://github.com/srinivasjangiti/frost) — cold-start recommendations and evaluation · [AirLock](https://github.com/srinivasjangiti/airlock) — identity and access management prototype · [Vaultify](https://github.com/srinivasjangiti/Vaultify) — client-side encryption experiment.
+**More engineering work:** [FROST](https://github.com/srinivasjangiti/Frost) — cold-start recommendations and evaluation ([demo](https://frostlearning.vercel.app)) · [AirLock](https://github.com/srinivasjangiti/Airlock-Middleware) — identity and access management prototype · [Vaultify](https://github.com/srinivasjangiti/Vaultify) — client-side encryption experiment.
 
 ---
 
@@ -73,7 +73,7 @@ Currently interning at **Shree Balaji Enterprises** in Mumbai. Open to early-car
 ## Research & writing
 
 - [BeforeYouSign: Semantic Retrieval](https://www.researchgate.net/publication/409337783_BeforeYouSign_Semantic_Retrieval_Paper_v2) — research preprint.
-- [FROST](https://github.com/srinivasjangiti/frost) — recommender-system benchmark pipeline and experiment documentation.
+- [FROST](https://github.com/srinivasjangiti/Frost) — recommender-system benchmark pipeline and experiment documentation.
 - [Medium](https://medium.com/@sriwanders) · [Substack](https://substack.com/@sriwanders) — essays and ideas beyond software.
 
 ---
