@@ -1,77 +1,56 @@
-<img src="assets/hero-light.svg" alt="Srinivas Jangiti | Software engineering and applied AI/ML | B.Tech CSE (AI), class of 2027" width="1120">
+<img src="assets/editorial/hero-ivory.svg" alt="Srinivas Jangiti. Software engineering and applied AI/ML. B.Tech CSE AI, class of 2027. Screen Monk on Microsoft Store; VIGIL has a reported test PR-AUC of 0.9666; BeforeYouSign semantic retrieval research preprint." width="1120">
 
 <p align="center">
-  <a href="https://srinivasjangiti.in"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/srinivasajan/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://srinivasjangiti.in"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/srinivasajan/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:srinivasajan.work@gmail.com">Email</a>
 </p>
 
-I am a Computer Science & Engineering (Artificial Intelligence) undergraduate who enjoys building systems that make complex problems usable. My work spans applied machine learning, full-stack applications, desktop software, and research-oriented experiments.
+I like building systems: software people can use, machine learning models that can be evaluated, and applied AI tools that solve a specific problem. Currently interning at **Shree Balaji Enterprises**, Mumbai, and open to early-career **software engineering, applied AI/ML and data-focused roles**.
 
-Currently interning at **Shree Balaji Enterprises** in Mumbai. Open to early-career opportunities in software engineering, applied AI/ML and data-focused technical roles.
+## Selected engineering work
 
----
+<p align="center">
+  <a href="https://github.com/srinivasjangiti/Screen-Monk-Showcase"><img src="assets/editorial/screen-monk.svg" alt="Screen Monk — privacy-first Windows screen-time and focus tracker published on the Microsoft Store. Electron, React, TypeScript and SQLite." width="400"></a>
+  &nbsp;
+  <a href="https://github.com/srinivasjangiti/BeforeYouSign-Neo"><img src="assets/editorial/beforeyousign.svg" alt="BeforeYouSign — AI-assisted contract review and semantic clause retrieval. Next.js, Transformers.js, PostgreSQL and LLMs." width="400"></a>
+</p>
 
-## Selected work
+**Screen Monk** — [Microsoft Store](https://apps.microsoft.com/detail/9p0zb405dsfr?hl=en-GB&gl=IN) · [Engineering case study](https://github.com/srinivasjangiti/Screen-Monk-Showcase)  
+**BeforeYouSign** — [Live platform](https://beforeyousign.vercel.app) · [Code and architecture](https://github.com/srinivasjangiti/BeforeYouSign-Neo) · [Research preprint](https://www.researchgate.net/publication/409337783_BeforeYouSign_Semantic_Retrieval_Paper_v2)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/srinivasjangiti/Screen-Monk-Showcase"><img src="https://srinivasjangiti.in/work/screen-monk/01-today-dashboard.webp" alt="Screen Monk dashboard" width="100%"></a>
-      <h3><a href="https://github.com/srinivasjangiti/Screen-Monk-Showcase">Screen Monk</a></h3>
-      <strong>Published on the Microsoft Store</strong><br>
-      Privacy-first Windows screen-time and focus tracker with local activity storage.
-      <p><code>Electron</code> <code>React</code> <code>TypeScript</code> <code>SQLite</code></p>
-      <a href="https://apps.microsoft.com/detail/9p0zb405dsfr?hl=en-GB&amp;gl=IN">Microsoft Store</a> · <a href="https://github.com/srinivasjangiti/Screen-Monk-Showcase">Engineering overview</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://beforeyousign.vercel.app"><img src="https://srinivasjangiti.in/work/beforeyousign/01-platform-hero.webp" alt="BeforeYouSign platform" width="100%"></a>
-      <h3><a href="https://github.com/srinivasjangiti/BeforeYouSign-Neo">BeforeYouSign</a></h3>
-      <strong>Applied AI · Legal technology</strong><br>
-      Document analysis, semantic clause retrieval, and AI-assisted contract review.
-      <p><code>Next.js</code> <code>Transformers.js</code> <code>PostgreSQL</code> <code>LLMs</code></p>
-      <a href="https://beforeyousign.vercel.app">Live project</a> · <a href="https://github.com/srinivasjangiti/BeforeYouSign-Neo">Repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/srinivasjangiti/vigil"><img src="https://srinivasjangiti.in/work/vigil/01-hero-simulator.webp" alt="VIGIL fraud scoring simulator" width="100%"></a>
-      <h3><a href="https://github.com/srinivasjangiti/vigil">VIGIL</a></h3>
-      <strong>Machine learning · Streaming inference</strong><br>
-      Online feature engineering, cost-sensitive fraud scoring, model comparison and explainability.
-      <p><code>Python</code> <code>LightGBM</code> <code>FastAPI</code> <code>SHAP</code></p>
-      <a href="https://thevigil.vercel.app">Live project</a> · <a href="https://github.com/srinivasjangiti/vigil#readme">Architecture &amp; benchmarks</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://shreebalajienterprises.live"><img src="https://srinivasjangiti.in/work/shree-balaji/01-homepage.webp" alt="Shree Balaji Enterprises live property website" width="100%"></a>
-      <h3><a href="https://shreebalajienterprises.live">Shree Balaji Enterprises</a></h3>
-      <strong>Client-facing software · Web engineering</strong><br>
-      Real estate discovery, loan calculators, enquiries and inventory administration.
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Vercel</code></p>
-      <a href="https://shreebalajienterprises.live">Live website</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/srinivasjangiti/vigil"><img src="assets/editorial/vigil.svg" alt="VIGIL — streaming fraud scoring with online features, LightGBM, FastAPI and SHAP." width="400"></a>
+  &nbsp;
+  <a href="https://shreebalajienterprises.live"><img src="assets/editorial/sbe.svg" alt="Shree Balaji Enterprises — live client-facing real estate discovery website with enquiries, loan calculators and inventory administration." width="400"></a>
+</p>
 
-**More engineering work:** [FROST](https://github.com/srinivasjangiti/Frost) — cold-start recommendations and evaluation ([demo](https://frostlearning.vercel.app)) · [AirLock](https://github.com/srinivasjangiti/Airlock-Middleware) — identity and access management prototype · [Vaultify](https://github.com/srinivasjangiti/Vaultify) — client-side encryption experiment.
+**VIGIL** — [Live simulator](https://thevigil.vercel.app) · [Architecture and benchmark methodology](https://github.com/srinivasjangiti/vigil#readme)  
+**Shree Balaji Enterprises** — [Deployed property website](https://shreebalajienterprises.live)
 
----
+<details>
+<summary><strong>Explore additional projects and research</strong></summary>
 
-## How I work
+- [FROST](https://github.com/srinivasjangiti/Frost) — cold-start recommendation systems, sparse/dense retrieval and multi-objective evaluation. [Demo](https://frostlearning.vercel.app).
+- [AirLock](https://github.com/srinivasjangiti/Airlock-Middleware) — identity and access management prototype exploring policies, time-limited permissions and audit workflows.
+- [Vaultify](https://github.com/srinivasjangiti/Vaultify) — client-side encryption and integrity-verification experiment.
 
-| Discipline | Areas I work in |
+</details>
+
+## Technical focus
+
+| | |
 | :-- | :-- |
-| Software engineering | TypeScript, JavaScript, Python, C++, Java, SQL; APIs, desktop and browser applications, system design |
-| Applied AI & machine learning | Model evaluation, classification, semantic retrieval, embeddings, LLM integration, explainability |
-| Full-stack systems | React, Next.js, FastAPI, PostgreSQL, SQLite, deployment |
-| Research interests | Information retrieval, trustworthy machine intelligence, digital wellbeing, astronomy and biotechnology |
+| **Software & systems** | Python, TypeScript, JavaScript, C++, Java, SQL · REST APIs · desktop and browser applications |
+| **Applied intelligence** | Classification · information retrieval · embeddings · LLM integration · evaluation · explainability |
+| **Application delivery** | Next.js · React · Electron · FastAPI · PostgreSQL · SQLite · Vercel |
 
-## Research & writing
+## Research & ideas
 
-- [BeforeYouSign: Semantic Retrieval](https://www.researchgate.net/publication/409337783_BeforeYouSign_Semantic_Retrieval_Paper_v2) — research preprint.
-- [FROST](https://github.com/srinivasjangiti/Frost) — recommender-system benchmark pipeline and experiment documentation.
-- [Medium](https://medium.com/@sriwanders) · [Substack](https://substack.com/@sriwanders) — essays and ideas beyond software.
+I am interested in information retrieval, trustworthy machine intelligence and digital wellbeing, alongside astronomy, biotechnology and the humanities.
+
+[ResearchGate preprint](https://www.researchgate.net/publication/409337783_BeforeYouSign_Semantic_Retrieval_Paper_v2) · [FROST research pipeline](https://github.com/srinivasjangiti/Frost) · [Medium](https://medium.com/@sriwanders) · [Substack](https://substack.com/@sriwanders)
 
 ---
 
-<p align="center"><a href="https://srinivasjangiti.in"><strong>srinivasjangiti.in</strong></a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/srinivasajan/">LinkedIn</a> &nbsp; / &nbsp; <a href="mailto:srinivasajan.work@gmail.com">Email</a></p>
+<p align="center"><a href="https://srinivasjangiti.in"><strong>srinivasjangiti.in</strong></a> · <a href="https://www.linkedin.com/in/srinivasajan/">Let's connect</a></p>
